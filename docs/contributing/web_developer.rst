@@ -41,11 +41,11 @@ Work in the public domain
 
 Unless there's a significant reason not to, prioritize openness and transparency in the work process. Collaboration usually occurs in shared :xref:`Mautic Google Drive` or on GitHub pull requests. This ensures that if a contributor is unable to complete a task, it's easy for someone else to pick up where they left off. It also means anyone can always find previous work if needed for future re-use.
 
-Please always ensure that you upload or push work at regular?ideally daily?intervals. Use the prefix of ``WIP-`` to indicate that the work is currently in progress.
+Please always ensure that you upload or push work at regular - ideally daily - intervals. Use the prefix of ``WIP-`` to indicate that the work is currently in progress.
 
 Update regularly
 ----------------
 
 Please provide regular updates on the task. If you can't complete the task, send the Team Lead a message to inform them so someone else can take it over.
 
-Life can be unpredictable, and it's easy to take on too much at once. There's no judgment here. The team's goal is to show respect for one another by providing as much notice as possible when unable to fulfill an assigned task.
+Life can be unpredictable, and it's easy to take on too much at once. There's no judgment here. Mautic's goal is to show respect for one another by providing as much notice as possible when unable to fulfill an assigned task.
